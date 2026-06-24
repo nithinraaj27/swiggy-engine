@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id SERIAL PRIMARY KEY,
+    restaurant TEXT NOT NULL,
+    item TEXT NOT NULL,
+    status TEXT NOT NULL,
+    driver_id INT,
+    ordered_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
